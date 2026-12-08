@@ -1,5 +1,5 @@
 <h1 align="center">
-  🧬 SCAU-PcdLab
+  🧬 EvoEdge Lab
 </h1>
 
 <p align="center">
@@ -19,7 +19,7 @@
 <h3>🏫 About the Lab</h3>
 
 <p>
-  <strong>SCAU-PcdLab</strong> is a research laboratory at
+  <strong>EvoEdge Lab</strong> is a research laboratory at
   <a href="https://www.scau.edu.cn/" target="_blank">South China Agricultural University (SCAU)</a>.
   We develop evolutionary, learning-based, and intelligent optimization methods for complex real-world problems.
 </p>
@@ -72,5 +72,5 @@ Paper implementations and project repositories will be added here as they are re
 ---
 
 <p align="center">
-  <sub>© SCAU-PcdLab · South China Agricultural University</sub>
+  <sub>© EvoEdge Lab · South China Agricultural University</sub>
 </p>
