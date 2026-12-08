@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://scau-pcdlab.github.io/" target="_blank">🏠 Homepage</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/SCAU-PcdLab">GitHub Organization</a>
 </p>
 
 <p align="center">
@@ -20,7 +19,7 @@
 
 <p>
   <strong>EvoEdge Lab</strong> is a research laboratory at
-  <a href="https://www.scau.edu.cn/" target="_blank">South China Agricultural University (SCAU)</a>.
+  South China Agricultural University (SCAU).
   We develop evolutionary, learning-based, and intelligent optimization methods for complex real-world problems.
 </p>
 
