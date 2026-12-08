@@ -47,8 +47,6 @@
 
 See [My Google Scholar Profile](https://scholar.google.com/citations?user=U9tjvNUAAAAJ&hl=zh-CN) or [My Homepage](https://yeshenpy.github.io/) for more details.
 
-## 2026
-
 * **[IEEE TEVC 2026]** Learning-Based Temporal Sequence of Constrained Handling Selection for Constrained Multi-Objective Evolutionary Optimization.
 * **[IEEE TEVC 2026]** Microscale Searching-Based Dynamic Constrained Multi-Objective Optimization for Uncrewed Aerial Vehicle Path Planning in Unknown Environments.
 * **[IEEE TEVC 2026]** Microscale-Searching Constrained Evolutionary Optimization for Diversity-Distribution-Guided Image Augmentation.
@@ -60,20 +58,11 @@ See [My Google Scholar Profile](https://scholar.google.com/citations?user=U9tjvN
 * **[IEEE TETCI 2026]** A Schema-Guided Constrained Multi-Objective Optimization Evolutionary Algorithm for Multiple Uncrewed Aerial Vehicle Path Planning.
 * **[EAAI 2026]** An Efficient Constrained Multi-Objective Evolutionary Algorithm with a Spatial Discretization Evaluation Mechanism for Unmanned Aerial Vehicle Path Planning.
 * **[SWEVO 2026]** Prediction-Based Dynamic Constrained Multi-Objective Optimization via Temporal–Spatial Response Error Suppression.
-
-## 2025
-
 * **[IEEE TEVC 2025]** A Tractive Population-Assisted Dual-Population and Two-Phase Evolutionary Algorithm for Constrained Multiobjective Optimization.
 * **[IEEE IoTJ 2025]** Dynamic Client Selection for Over-the-Air Federated Learning Network.
-
-## 2024
-
 * **[ESWA 2024]** A Novel Multi-Objective Evolutionary Algorithm with a Two-Fold Constraint-Handling Mechanism for Multiple UAV Path Planning.
 * **[IEEE TR 2024]** Code Multiview Hypergraph Representation Learning for Software Defect Prediction.
 * **[IEEE TITS 2024]** Joint Energy and Completion Time Difference Minimization for UAV-Enabled Intelligent Transportation Systems: A Constrained Multi-Objective Optimization Approach.
-
-## 2023
-
 * **[IEEE IoTJ 2023]** Joint Interdependent Task Scheduling and Energy Balancing for Multi-UAV-Enabled Aerial Edge Computing: A Multiobjective Optimization Approach.
 
 # ⭐️ Popular repositories
