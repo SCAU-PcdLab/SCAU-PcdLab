@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://scau-pcdlab.github.io/" target="_blank">🏠 Homepage</a>
-  &nbsp;·&nbsp;
+  &nbsp;&nbsp;
 </p>
 
 <p align="center">
