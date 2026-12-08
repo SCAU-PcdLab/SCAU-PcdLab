@@ -13,8 +13,6 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=SCAU-PcdLab&style=flat">
 </p>
 
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=SCAU-PcdLab&show_icons=true&hide_title=true&theme=default" />
-
 <h3>🏫 About the Lab</h3>
 
 <p>
