@@ -45,7 +45,7 @@
 
 # 📑 Papers
 
-See [My Google Scholar Profile](https://scholar.google.com/citations?user=U9tjvNUAAAAJ&hl=zh-CN) or [My Homepage](https://yeshenpy.github.io/) for more details.
+See [My Google Scholar Profile](https://scholar.google.com/citations?hl=zh-CN&user=BBX4wYoAAAAJ) or [My Homepage](https://scau-pcdlab.github.io/) for more details.
 
 * **[IEEE TEVC 2026]** Learning-Based Temporal Sequence of Constrained Handling Selection for Constrained Multi-Objective Evolutionary Optimization.
 * **[IEEE TEVC 2026]** Microscale Searching-Based Dynamic Constrained Multi-Objective Optimization for Uncrewed Aerial Vehicle Path Planning in Unknown Environments.
